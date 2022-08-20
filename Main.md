@@ -1,4 +1,4 @@
-Welcome to the main-service wiki!
+
 # main-service 
 * 프론트엔드 프로젝트
 * NextJs 프레임워크 사용 (typescript)
